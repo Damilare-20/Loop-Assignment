@@ -1,0 +1,7 @@
+              Description
+This JavaScript program loops through an array containing both numbers and text values.
+
+           The program:
+ Identifies and displays non-number values.
+ Finds all odd numbers in the array.
+ Calculates and displays the sum of the odd numbers.
